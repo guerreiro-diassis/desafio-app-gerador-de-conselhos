@@ -1,0 +1,10 @@
+@media (max-width: 576px) {
+    .main-card {
+        width: 90vw;
+        transform: translateX(-10px);
+    }
+    
+    .main-card .card-advice {
+    font-size: 16px;
+}
+}
